@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!--
+  SOCRadar XTI alarms for the NetWitness CEF parser.
+  Path on the Log Decoder: /etc/netwitness/ng/envision/etc/devices/cef/cef-custom.xml
+  If the file already exists, add only the Vendor2Device line to its VendorProducts
+  section: do not replace the file. Then reload the parsers.
+-->
+<DEVICEMESSAGES>
+  <VendorProducts>
+    <Vendor2Device vendor="SOCRadar" product="XTI" device="socradar" group="Analysis"/>
+  </VendorProducts>
+</DEVICEMESSAGES>

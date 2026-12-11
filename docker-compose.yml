@@ -1,0 +1,12 @@
+services:
+  socradar-netwitness:
+    build: .
+    env_file: .env
+    volumes:
+      - state:/app/state
+      # TLS only: the CA that signed the Log Decoder certificate
+      # - ./certs:/certs:ro
+    restart: unless-stopped
+
+volumes:
+  state:
