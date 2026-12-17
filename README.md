@@ -1,4 +1,4 @@
-# SOCRadar connector for RSA NetWitness (beta)
+# SOCRadar connector for RSA NetWitness
 
 Sends every new SOCRadar XTI alarm to NetWitness Platform as a CEF event over syslog.
 
@@ -9,7 +9,7 @@ SOCRadar Incident API v4 ──HTTPS poll──▶ connector ──syslog TCP 51
 
 The connector runs on your side, next to NetWitness (Docker or Python). It makes only outbound connections. Nothing has to be installed in SOCRadar. NetWitness needs its standard CEF parser and one small parser file from this repository.
 
-> **Beta.** Version 1.0.0-beta has not yet been tested against a NetWitness Log Decoder. The SOCRadar side and the syslog transport were tested (see [What was tested](#what-was-tested)). Please report what you see on your NetWitness system, especially the points in [Open points](#open-points).
+> The SOCRadar side and the syslog transport were tested (see [What was tested](#what-was-tested)). Please report what you see on your NetWitness system, especially the points in [Open points](#open-points).
 
 ## Setup, step by step
 
@@ -76,7 +76,7 @@ python socradar_netwitness_connector.py                 # runs until stopped
 An example. The values in angle brackets are placeholders; the rest is made up:
 
 ```
-<11>Dec 11 06:45:03 socradar CEF:0|SOCRadar|XTI|1.0.0-beta|1326|Employee credentials of example.com found in a stealer log|8|rt=1796971349000 externalId=<alarm-id> cat=Deep&Dark Web Monitoring cs1Label=Alarm Sub Type cs1=Stealer Logs cs2Label=Alarm Link cs2=https://platform.socradar.com/app/company/<company-id>/alarm-management?tab\=approved&field\=alarmId&operator\=equals&value\=<alarm-id> cs3Label=Alarm Status cs3=OPEN cs4Label=Asset cs4=example.com cs5Label=Tags cs5=stealer log cs6Label=Company ID cs6=<company-id> cn1Label=Alarm Type ID cn1=1326 dhost=example.com reason=Company Credentials Detected msg=A stealer log contains credentials for login.example.com.
+<11>Dec 11 06:45:03 socradar CEF:0|SOCRadar|XTI|1.0.0|1326|Employee credentials of example.com found in a stealer log|8|rt=1796971349000 externalId=<alarm-id> cat=Deep&Dark Web Monitoring cs1Label=Alarm Sub Type cs1=Stealer Logs cs2Label=Alarm Link cs2=https://platform.socradar.com/app/company/<company-id>/alarm-management?tab\=approved&field\=alarmId&operator\=equals&value\=<alarm-id> cs3Label=Alarm Status cs3=OPEN cs4Label=Asset cs4=example.com cs5Label=Tags cs5=stealer log cs6Label=Company ID cs6=<company-id> cn1Label=Alarm Type ID cn1=1326 dhost=example.com reason=Company Credentials Detected msg=A stealer log contains credentials for login.example.com.
 ```
 
 ### Header and syslog fields

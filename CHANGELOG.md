@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.0 - 2026-12-17
+
+- Version label without the beta suffix. No code change.
+
 ## 1.0.0-beta - 2026-12-11
 
 - SOCRadar alarm → one CEF event over syslog to a NetWitness Log Decoder or Virtual Log Collector: TCP (default), UDP or TLS.

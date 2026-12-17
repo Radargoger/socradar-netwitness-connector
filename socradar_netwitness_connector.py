@@ -42,7 +42,7 @@ from typing import Any, Iterator
 
 import requests
 
-__version__ = "1.0.0-beta"
+__version__ = "1.0.0"
 
 log = logging.getLogger("socradar-netwitness")
 
